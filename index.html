@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A* Pathfinding Visualizer</title>
+	<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 A* Pathfinding Visualizer</h1>
+        <div class="info">
+            Click to place walls | Right-click to set start (green) | Ctrl+click to set end (red)
+        </div>
+        
+        <div class="controls">
+            <button class="btn-secondary" onclick="visualize()">Start Visualization</button>
+            <button class="btn-primary" onclick="clearPath()">Clear Path</button>
+            <button class="btn-danger" onclick="clearGrid()">Clear Grid</button>
+        </div>
+
+        <div id="grid"></div>
+
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-box" style="background: #48bb78;"></div>
+                <span>Start</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-box" style="background: #f56565;"></div>
+                <span>End</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-box" style="background: #ffffff;"></div>
+                <span>Wall</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-box" style="background: #fbd38d;"></div>
+                <span>Visited</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-box" style="background: #667eea;"></div>
+                <span>Path</span>
+            </div>
+        </div>
+
+        <div class="status" id="status"></div>
+    </div>
+	<script type="module" src="./dist/main.js"></script>
+</body>
+</html>
