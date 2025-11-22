@@ -5,7 +5,7 @@ npm i
 npm run serve
 ```
 
-Estos comandos instalaran los paquetes necesarios e iniciaran el servidor
+Estos comandos instalaran los paquetes necesarios e iniciaran el servidor<br>
 Desde el navegador acceda a la direccion:
 ```
 localhost:3000
